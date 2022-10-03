@@ -158,26 +158,3 @@ Slots are used to create a location that an item can be inserted into. When the 
 
 ### Finish
 ![image](https://user-images.githubusercontent.com/2043673/193337781-bba52757-a774-415e-a30d-0b994dbf40ec.png)
-
-
-## Index
-- [Collider](https://github.com/xviable/escape-sim-room-editor-docs/blob/main/logic-objects.md#collider)
-- [Display](https://github.com/xviable/escape-sim-room-editor-docs/blob/main/logic-objects.md#display)
-- [Empty](https://github.com/xviable/escape-sim-room-editor-docs/blob/main/logic-objects.md#empty)
-- [Finish](https://github.com/xviable/escape-sim-room-editor-docs/blob/main/logic-objects.md#finish)
-- [Fog](https://github.com/xviable/escape-sim-room-editor-docs/blob/main/logic-objects.md#fog)
-- [Light](https://github.com/xviable/escape-sim-room-editor-docs/blob/main/logic-objects.md#light)
-- [Lock](https://github.com/xviable/escape-sim-room-editor-docs/blob/main/logic-objects.md#lock)
-- [Obstacle](https://github.com/xviable/escape-sim-room-editor-docs/blob/main/logic-objects.md#obstacle)
-- [Open Link](https://github.com/xviable/escape-sim-room-editor-docs/blob/main/logic-objects.md#open-link)
-- [Post-Processing](https://github.com/xviable/escape-sim-room-editor-docs/blob/main/logic-objects.md#post-processing)
-- [Script](https://github.com/xviable/escape-sim-room-editor-docs/blob/main/logic-objects.md#script)
-- [Sky Box](https://github.com/xviable/escape-sim-room-editor-docs/blob/main/logic-objects.md#sky-box)
-- [Slot](https://github.com/xviable/escape-sim-room-editor-docs/blob/main/logic-objects.md#slot)
-- [Sound](https://github.com/xviable/escape-sim-room-editor-docs/blob/main/logic-objects.md#sound)
-- [Spawn Point](https://github.com/xviable/escape-sim-room-editor-docs/blob/main/logic-objects.md#spawn)
-- [Teleport](https://github.com/xviable/escape-sim-room-editor-docs/blob/main/logic-objects.md#teleport)
-- [Transparent](https://github.com/xviable/escape-sim-room-editor-docs/blob/main/logic-objects.md#transparent)
-- [Transparent (Double-Sided)](https://github.com/xviable/escape-sim-room-editor-docs/blob/main/logic-objects.md#transparent-double-sided)
-- [Trigger](https://github.com/xviable/escape-sim-room-editor-docs/blob/main/logic-objects.md#trigger)
-- [Visibility Activator](https://github.com/xviable/escape-sim-room-editor-docs/blob/main/logic-objects.md#activator)
