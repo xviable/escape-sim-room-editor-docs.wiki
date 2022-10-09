@@ -1,5 +1,5 @@
-# Useful Objects
-There are many different tools under "Logic Objects" in Escape Simulator that enable you to do special things in your room that would otherwise be difficult or impossible.
+# Logic Objects
+There are many different tools under "Logic" in Escape Simulator that enable you to do special things in your room that would otherwise be difficult or impossible.
 
 ## Physical
 
