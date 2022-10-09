@@ -1,4 +1,4 @@
-# Object Behaviors
+# Object Behaviours
 
 - Animation
 - Button
