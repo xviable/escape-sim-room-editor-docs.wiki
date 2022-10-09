@@ -13,7 +13,12 @@
       <td align="center">Fog</td>
     </tr>
     <tr>
-      <td align="center">Lock</td>
+      <td align="center">
+        <a href="https://github.com/xviable/escape-sim-room-editor-docs/wiki/Lock">
+          <img src="https://user-images.githubusercontent.com/2043673/194774212-3ce30358-d0b0-4cf4-8af7-1bda7f4272ad.png"><br/>
+          <b>Lock</b>
+        </a>
+      </td>
       <td align="center">Obstacle</td>
       <td align="center">Open Link</td>
       <td align="center">Skybox</td>
