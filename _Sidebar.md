@@ -3,3 +3,5 @@
 [Home](https://github.com/xviable/escape-sim-room-editor-docs/wiki)
 
 [Logic Objects](https://github.com/xviable/escape-sim-room-editor-docs/wiki/Logic-Objects)
+
+[Scripting (LUA)](https://github.com/xviable/escape-sim-room-editor-docs/wiki/Scripting)
