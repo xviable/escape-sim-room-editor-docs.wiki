@@ -2,6 +2,8 @@
 
 [Home](https://github.com/xviable/escape-sim-room-editor-docs/wiki)
 
+[Objects / Props](https://github.com/xviable/escape-sim-room-editor-docs/wiki/Objects---Props)
+
 [Logic Objects](https://github.com/xviable/escape-sim-room-editor-docs/wiki/Logic-Objects#logic-objects)
 
 [Object Behaviours](https://github.com/xviable/escape-sim-room-editor-docs/wiki/Object-Behaviours#object-behaviours)
