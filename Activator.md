@@ -1,3 +1,6 @@
+> [Logic Objects](https://github.com/xviable/escape-sim-room-editor-docs/wiki/Logic-Objects) > **Activator**
+---
+
 Used to activate and/or deactivate certain props or properties of a prop. To activate the function of a Activator Component target it with a: Button, Animation, or Lock, and trigger it with a signal from one of those logic props. If none of the Targeting checkmarks is checked the Activator Component goes through the list of Targeting Objects but does nothing to the objects. Disabling a property of a prop while it is in a player inventory or in a slot will make the player drop the prop on the player's current location and disable the Targeted properties of the prop.
 
 
