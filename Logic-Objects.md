@@ -1,4 +1,4 @@
-> _**Logic Objects**_
+> **Logic Objects**
 ---
 
 <table>
