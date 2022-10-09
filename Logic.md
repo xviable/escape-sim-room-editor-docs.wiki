@@ -94,7 +94,7 @@ To trigger a Visibility Activator, target it with a Button, an Animation, Locks 
 ---
 
 ### Lock
-Locks are a logic object that, when sent its configured password, will "unlock" and can send an output to another logic object or other objects with specific "Behavior" <!-- TODO: Set a link to behaviors page --> properties set. Locks are used to trigger events when certain requirements are met.
+[Locks](https://github.com/xviable/escape-sim-room-editor-docs/wiki/Locks) are a logic object that, when sent its configured password, will "unlock" and can send an output to another logic object or other objects with specific "Behavior" <!-- TODO: Set a link to behaviors page --> properties set. Locks are used to trigger events when certain requirements are met.
 
 #### Common uses for a lock
 1. Used to make a lock in game have actual functionality
