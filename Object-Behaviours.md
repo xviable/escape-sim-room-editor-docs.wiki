@@ -1,7 +1,7 @@
 # Object Behaviours
 
 - Animation
-- Button
+- [Button](https://github.com/xviable/escape-sim-room-editor-docs/wiki/Button#button)
 - Turnable
 - Dial
 - Zoomable
