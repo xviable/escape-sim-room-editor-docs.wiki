@@ -4,6 +4,8 @@
 # Dial
 Dials are the most obscure object class as of now. They are rarely used because they are a bit buggy and Turnables basically do the same job. But for some riddles you might need to try your luck with them! They have some unique features. It e.g. allows a turning puzzle piece that does not "snap" into position.
 
+![image](https://user-images.githubusercontent.com/2043673/194778982-0fa935ba-9ba1-477c-9ed9-fdfb254d1277.png)
+
 ## Properties
 WORLD AXIS
 This determines the axis around which the turnable spins. There is no player axis, because the player is supposed to grab a part of the dial and spin it manually in the needed direction. The handling is a bit wonky.
