@@ -5,6 +5,8 @@
 # Sound
 The game allows for the adding of custom sounds. Sounds get activated with an activation input from a button, a trigger field, lock or a slot. They can be activated by animations.
 
+![image](https://user-images.githubusercontent.com/2043673/194778995-133e0db6-b57a-42a9-9318-fbca879103af.png)
+
 ## Properties
 Asset: Here you choose either one of the "Presets" sounds that are already in the game or you choose a custom sound file. This soundfile needs to be located in your room folder. The Presets will not allow you to change the options aside of "active on start" and "volume scale".
 
