@@ -1,7 +1,11 @@
+> [Logic Objects](https://github.com/xviable/escape-sim-room-editor-docs/wiki/Logic-Objects) > **Lock**
+
+---
+
+# Lock
 Locks are used to trigger events (opening chests, winning, animations, etc) if certain requirements are met.
 Locks accept input from Dials, Turnables, Buttons, Slots, Triggers and OTHER LOCKS. This is important for all more complext lecel setups.
 Remember that Dials and Turnables are able to give input that ranges from 0 to whatever you set, while Button, Slots, Triggers and other Locks only can send one specific number and 0.
-
 
 Lock Settings:
 
