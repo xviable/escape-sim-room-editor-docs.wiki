@@ -4,6 +4,8 @@
 # Turnable
 Turnables are used as inputs for locks. They can give a range of values as output, starting with 0 and ending with the number of steps you assign -1
 
+![image](https://user-images.githubusercontent.com/2043673/194778976-a8be7ab8-93a7-4ae2-956a-f9f929497442.png)
+
 ## Properties
 WORLD AXIS
 This determines along which axis your turnable will turn when moved. Sideways, upwards, etc. and in which direction the next higher "number" is.
