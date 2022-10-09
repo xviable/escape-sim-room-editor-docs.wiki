@@ -1,6 +1,9 @@
 > **Logic Objects**
 ---
 
+# Logic Objects
+There are many different tools under the "Logic" section that enable you to do special things in your room that would otherwise be difficult or impossible.
+
 <table>
   <tbody>
     <tr>
