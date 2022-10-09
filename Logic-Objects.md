@@ -114,7 +114,12 @@ There are many different tools under the "Logic" section that enable you to do s
           <b>Trigger</b>
         </a>
       </td>
-      <td align="center" valign="middle" width="150" height="120"></td>
+      <td align="center" valign="middle" width="150" height="120">
+        <a href="https://github.com/xviable/escape-sim-room-editor-docs/wiki/Script">
+          <img src="https://user-images.githubusercontent.com/2043673/194778280-f30b83ee-471e-487a-8377-8ebb72b7ad29.png"><br/>
+          <b>Script</b>
+        </a>
+      </td>
       <td align="center" valign="middle" width="150" height="120"></td>
       <td align="center" valign="middle" width="150" height="120"></td>
     </tr>
