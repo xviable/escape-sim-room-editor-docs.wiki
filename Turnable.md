@@ -17,6 +17,7 @@ This determines how many snap positions the turnable will have and how many diff
 LOCKS
 The lock(s) this turnable gives information to. If it is an "inplace" lock, make sure to assign the turnable to the correct position of password digits!
 
+## Helpful Tips
 There is NO RULE OF THUMB regarding the way the World Axis setting for objects when you spawn them in. The angle they move as a turnable is based on their native orientation that you can see when you have a look at the local coordinates of the object. Here is a small overlook over the most common turnables:
 
 ![image](https://user-images.githubusercontent.com/2043673/194778053-9031a785-660e-42fc-a16c-c8e66fbc5f2f.png)
@@ -40,6 +41,3 @@ Since this is difficult to memorize and prone to make mistakes happen, remember 
 Turnables can be everything. A valve, a numbers lock, a stature or even an elephant.
 
 Keep in mind you can retexture your Turnables to have custom faces that show numbers, symbols or whatever else you want!
-
-## Helpful Tips
-Helpful Tips
