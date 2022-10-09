@@ -7,15 +7,50 @@
           <b>Visibility Activator</b>
         </a>
       </td>
-      <td align="center">Collider</td>
-      <td align="center">Display</td>
-      <td align="center">Light</td>
+      <td align="center">
+        <a href="https://github.com/xviable/escape-sim-room-editor-docs/wiki/">
+          <img src=""><br/>
+          <b>Collider</b>
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://github.com/xviable/escape-sim-room-editor-docs/wiki/">
+          <img src=""><br/>
+          <b>Display</b>
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://github.com/xviable/escape-sim-room-editor-docs/wiki/">
+          <img src=""><br/>
+          <b>Light</b>
+        </a>
+      </td>
     </tr>
     <tr>
-      <td align="center">Post Processing</td>
-      <td align="center">Empty</td>
-      <td align="center">Finish</td>
-      <td align="center">Fog</td>
+      <td align="center">
+        <a href="https://github.com/xviable/escape-sim-room-editor-docs/wiki/">
+          <img src=""><br/>
+          <b>Post Processing</b>
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://github.com/xviable/escape-sim-room-editor-docs/wiki/">
+          <img src=""><br/>
+          <b>Empty</b>
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://github.com/xviable/escape-sim-room-editor-docs/wiki/">
+          <img src=""><br/>
+          <b>Finish</b>
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://github.com/xviable/escape-sim-room-editor-docs/wiki/">
+          <img src=""><br/>
+          <b>Fog</b>
+        </a>
+      </td>
     </tr>
     <tr>
       <td align="center">
@@ -24,18 +59,58 @@
           <b>Lock</b>
         </a>
       </td>
-      <td align="center">Obstacle</td>
-      <td align="center">Open Link</td>
-      <td align="center">Skybox</td>
+      <td align="center">
+        <a href="https://github.com/xviable/escape-sim-room-editor-docs/wiki/">
+          <img src=""><br/>
+          <b>Obstacle</b>
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://github.com/xviable/escape-sim-room-editor-docs/wiki/">
+          <img src=""><br/>
+          <b>Open Link</b>
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://github.com/xviable/escape-sim-room-editor-docs/wiki/">
+          <img src=""><br/>
+          <b>Skybox</b>
+        </a>
+      </td>
     </tr>
     <tr>
-      <td align="center">Slot</td>
-      <td align="center">Sound</td>
-      <td align="center">Spawn</td>
-      <td align="center">Teleport</td>
+      <td align="center">
+        <a href="https://github.com/xviable/escape-sim-room-editor-docs/wiki/">
+          <img src=""><br/>
+          <b>Slot</b>
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://github.com/xviable/escape-sim-room-editor-docs/wiki/">
+          <img src=""><br/>
+          <b>Sound</b>
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://github.com/xviable/escape-sim-room-editor-docs/wiki/">
+          <img src=""><br/>
+          <b>Spawn</b>
+        </a>
+      </td>
+      <td align="center">
+        <a href="https://github.com/xviable/escape-sim-room-editor-docs/wiki/">
+          <img src=""><br/>
+          <b>Teleport</b>
+        </a>
+      </td>
     </tr>
     <tr>
-      <td align="center">Trigger</td>
+      <td align="center">
+        <a href="https://github.com/xviable/escape-sim-room-editor-docs/wiki/">
+          <img src=""><br/>
+          <b>Trigger</b>
+        </a>
+      </td>
       <td align="center"></td>
       <td align="center"></td>
       <td align="center"></td>
