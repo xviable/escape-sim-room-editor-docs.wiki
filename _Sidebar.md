@@ -4,7 +4,7 @@
 
 [General Knowledge](https://github.com/xviable/escape-sim-room-editor-docs/wiki/General-Knowledge)
 
-[Objects / Props](https://github.com/xviable/escape-sim-room-editor-docs/wiki/Objects---Props)
+[Objects / Props](https://github.com/xviable/escape-sim-room-editor-docs/wiki/Objects---Props#objects--props)
 
 [Logic Objects](https://github.com/xviable/escape-sim-room-editor-docs/wiki/Logic-Objects#logic-objects)
 
