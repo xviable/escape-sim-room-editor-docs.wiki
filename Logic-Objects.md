@@ -1,4 +1,4 @@
-> https://github.com/xviable/escape-sim-room-editor-docs/wiki/Logic-Objects
+> **Logic Objects**
 ---
 
 <table>
