@@ -1,7 +1,12 @@
 <table>
   <tbody>
     <tr>
-      <td align="center">Visibility Activator</td>
+      <td align="center">
+        <a href="https://github.com/xviable/escape-sim-room-editor-docs/wiki/">
+          <img src="https://user-images.githubusercontent.com/2043673/194774626-20307085-3abf-4322-b2a0-e2b22fdfda64.png"><br/>
+          <b>Visibility Activator</b>
+        </a>
+      </td>
       <td align="center">Collider</td>
       <td align="center">Display</td>
       <td align="center">Light</td>
