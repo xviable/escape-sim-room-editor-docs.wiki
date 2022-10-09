@@ -20,7 +20,7 @@
     <tr>
       <td align="center">
         <a href="https://github.com/xviable/escape-sim-room-editor-docs/wiki/Lock">
-          <img src="https://user-images.githubusercontent.com/2043673/194774212-3ce30358-d0b0-4cf4-8af7-1bda7f4272ad.png"><br/>
+          <img src="https://user-images.githubusercontent.com/2043673/194774680-95114a53-5d91-44e5-a407-5829e00e86c7.png"><br/>
           <b>Lock</b>
         </a>
       </td>
