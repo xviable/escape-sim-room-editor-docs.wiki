@@ -23,3 +23,16 @@ DRAGGABLE: Items will be draggable by the player and follow the laws of gravity.
 The checkbox IS OBSTACLE determines if players are able to walk through it. Make sure to check that your chests, closets, doors and other means of storage are obstacles! Else players can just walk right into them and pick up their contents.
 
 Important to know is that the natural obstacle box of many items is not big enough. So people will still be able to pick items from your locked chests in some cases. The way to prevent this from happening is to add additional LOGICAL OBJECT OBSTACLES around a chest e.g., to keep your players at a greater distance.
+
+## Scaling, Moving and Turning
+Scaling can be used to mirror items, if they are pulled beyond their thinnest point.
+
+If you press T items will turn on one axis 90°. Just T is the green axis, shift+T is blue axis and alt+T is the red axis. Thanks to Zek for this.
+
+If you align items via turning and moving you can on top of your screen switch between "global view", using the axis system of the room, or "local view", showing you the turning axis and moving directions based on the orientation of the object you selected. This is immensely helpful designs that require several items to not follow the main room axis.
+
+Weird scaling issues of buttons or animations or even pickables that blow up in your inventory can be the result of parenting issues. Scaled parents can affect the scale of their "children". To prevent that make all the objects be the children of an Empty. Or find other ways to not directly assign the affected object to the scaled object.
+
+You can move objects and animations by 0.25 if you hold ctrl while moving. Thanks to Wolff for this!
+
+DO NOT TRY TO T SPIN TRIGGER FIELDS, this causes you to lose your button bindings.
