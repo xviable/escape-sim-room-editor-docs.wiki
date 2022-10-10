@@ -3,4 +3,18 @@
 ---
 
 # Empty
-An item without physical properties. It can be used as a parent for other objects to be able to move them all at once and to organize item groups. Additionally it can be animated and be used as a timer or to animate objects that are not animations themselves. Or to stack animations, since every object can only store one.
+An item that can be used to link items together via parent/children relationships. Empties can be animated, can be parents, and can give outputs as animations. Empties do not have physical properties of their own.
+
+
+<img src="https://user-images.githubusercontent.com/2043673/193335381-a0a2d8a8-76f0-44af-a78a-fddfd4bf4f3b.png" width="700">
+
+#### Common uses for an empty
+1. Used as a parent for other objects to allow you to:
+    - Move all the children at once
+    - Organize items into groups
+    - Act as an in-between to prevent scaling issues (if the empty keeps its original 1:1:1 uniform scale)
+1. It can be animated to:
+    - Be used as a timer
+    - Move child objects
+    - Send numeric output and trigger other logic items
+    - Stack animations since objects can only store one animation
