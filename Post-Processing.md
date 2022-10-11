@@ -15,7 +15,7 @@ An object to change the way that the player's screen will process light. When gi
 
 **Post-exposure**: How you want light to affect the scene. Acts like in photography having the shutter open for a lesser or longer period of time. At the low end of the slider the scene will appear more dark, and at the high end the scene will appear more bright.
 
-**Hue**: Not much unlike the "tint" slider, this will shift all the color in the scene toward whatever hue you choose on the slider. Features the whole rainbow of colors on the slider, from Blue/Purple/Red/Yellow/Green/Blue.
+**Hue**: Not much unlike the "tint" slider, this will shift all the color in the scene toward whatever hue you choose on the slider, but it will preserve luminosity and contrast. Features the whole rainbow of colors on the slider, from Blue/Purple/Red/Yellow/Green/Blue.
 
 **Use Color Filter**: Enables or disables the color filter feature
 
