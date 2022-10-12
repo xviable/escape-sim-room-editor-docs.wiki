@@ -39,8 +39,9 @@ Locks accept input from Dials, Turnables, Buttons, Slots, Triggers and _other Lo
 - **Password**
 
   Locks need a password, which can consist of one input or several more. To create a new password digit, fill out the empty box. A new empty box for the next digit will appear.
-If you want your lock to open to 3 number spinners that you want to show the numbers "1 - 2 - 3" for unlock, you need to enter in the first box "1", in the second box "2" and the third "3". Link each spinner to the lock digit it is supposed to refer to (if you are using the Inplace type of lock, which you should for a normal number lock).
-If you want Buttons, Slots, Triggers contribute to a lock, keep in mind that they only can send 0 or 1 to the password digits.
+
+  For Example: If you wanted a lock to open to 3 number spinners with the password "1 - 2 - 3" for unlock, you need to enter in the first box "1", in the second box "2" and the third "3". You would then link each Turnable to the lock position it is supposed to refer to (if you are using the Inplace type of lock, which you should for a regular number lock).
+
 
 - **Output Value**
 
@@ -87,4 +88,4 @@ If you want Buttons, Slots, Triggers contribute to a lock, keep in mind that the
 
 ### Gotchas
 - Locks that get relocked will turn their status to "0" and send a "passive" 0 to connected locks. That means it will change the input on the connected lock but not cause the lock to check if the password conditions are met
-- Remember that Dials and Turnables are able to give input that ranges from 0 to whatever you set, while Button, Slots, Triggers and other Locks only can send one specific number and 0.
+- Remember that Dials and Turnables are able to give input that ranges from 0 to whatever you set, while Button, Slots, Triggers and other Locks only can send one specific number (Output Value) and 0.
