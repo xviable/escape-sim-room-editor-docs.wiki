@@ -8,12 +8,16 @@ Intended purpose is for showing off your other created rooms, linking a guide to
 
 <img src="https://user-images.githubusercontent.com/2043673/193337090-1fdb77df-912b-4797-8808-f8ca1e9cabec.png" width="700" />
 
-### Allowed Links:
-- steamcommunity.com/
-- store.steampowered.com/
-- en.wikipedia.org/
+### Properties
+- **Link (Steam/Wiki)**
 
-### Link Examples:
-- https://steamcommunity.com/app/1435790/workshop
-- https://en.wikipedia.org/wiki/Main_Page
+  Changes the website that the link will go to.
 
+  **Allowed Links**
+  - steamcommunity.com/
+  - store.steampowered.com/
+  - en.wikipedia.org/
+  
+  **Link Examples**
+  - https://steamcommunity.com/app/1435790/workshop
+  - https://en.wikipedia.org/wiki/Main_Page
