@@ -14,7 +14,7 @@ Locks accept input from Dials, Turnables, Buttons, Slots, Triggers and _other Lo
 
 **Type** _(Inplace | Continuous | Fixed)_
 
-- **Inplace**
+  - **Inplace**
   
   Each input is assigned to a specific position of the password.
   In this example, all of the buttons are assigned to the first position, so only the first position changes when a button is pressed.
@@ -22,32 +22,32 @@ Locks accept input from Dials, Turnables, Buttons, Slots, Triggers and _other Lo
   <img src="https://github.com/xviable/escape-sim-room-editor-docs/blob/main/images/inplace-lock.gif?raw=true" height="125">
 
 
-- **Fixed**
+  - **Fixed**
 
   Similar to Continuous. Any input that is sent to the lock, no matter where it comes from or what position it is sent to, changes the value next in line. When the last value is entered it will loop back to the beginning. Each time the first value is entered, the remaining values are set to 0. Use this lock type when you want to make sure that values are entered in the correct order, but do not want previous attempts to impact it. You should likely use custom output values on your buttons/slots/inputs when using this lock type.
 
   <img src="https://github.com/xviable/escape-sim-room-editor-docs/blob/main/images/fixed-lock.gif?raw=true" height="125">
 
 
-- **Continuous**
+  - **Continuous**
 
    Similar to Fixed. Any input that is sent to the lock, no matter where it comes from or what position it is sent to, changes the value next in line. When the last value is entered it will loop back to the beginning. Use this lock type when it only matters that a combination is entered in the correct order. You should likely use custom output values on your buttons/slots/inputs when using this lock type.
   
   <img src="https://github.com/xviable/escape-sim-room-editor-docs/blob/main/images/continuous-lock.gif?raw=true" height="125">
 
 
-**Password**
+- **Password**
 
 Locks need a password, which can consist of one input or several more. To create a new password digit, fill out the empty box. A new empty box for the next digit will appear.
 If you want your lock to open to 3 number spinners that you want to show the numbers "1 - 2 - 3" for unlock, you need to enter in the first box "1", in the second box "2" and the third "3". Link each spinner to the lock digit it is supposed to refer to (if you are using the Inplace type of lock, which you should for a normal number lock).
 If you want Buttons, Slots, Triggers contribute to a lock, keep in mind that they only can send 0 or 1 to the password digits.
 
-**Output Value**
+- **Output Value**
 
 The numerical value the lock sends out to another lock when it gets unlocked.
 
 
-**Logic Type**
+- **Logic Type**
 
 This determines how the lock handles input. For an example with a 2 button input for a 2 digit password:
 AND: Both buttons must be pressed for the lock to open.
@@ -55,27 +55,27 @@ OR: Any of the buttons can be pressed for the lock to open. So pressing one afte
 XOR: Just ONE button can be pressed down to cause the lock to unlock. If two buttons are pressed, the lock is locked.
 
 
-**Negate**
+- **Negate**
 
 Any input that is NOT the correct password will make the lock unlock. This is used for logic gate setups.
 
 
-**Disable On Unlock**
+- **Disable On Unlock**
 
 This box determines if a lock is reusable or no longer can be interacted with once the password conditions were met for the first time.
 
 
-**Check Password Delay**
+- **Check Password Delay**
 
 Can be set to determine how much time has to pass before the lock checks if the input numbers match the set password.
 
 
-**On Unlock**
+- **On Unlock**
 
 If the password conditions are met, things that you add here will get activated by the lock. The targets can be animations, effects or more locks.
 
 
-**On Lock**
+- **On Lock**
 
 If the password conditions are no longer met, things that are added here will get activated. It can activate animations, but apparently this can not be used to send a 1/0 value to another lock.
 
