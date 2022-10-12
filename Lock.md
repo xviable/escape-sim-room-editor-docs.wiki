@@ -20,7 +20,6 @@ NEEDED FOR KEYPADS OR OTHER RIDDLES THAT REQUIRE INPUTS IN A SPECIFIC ORDER. Use
 
 Inplace: Works in the same way as continuous with the difference that all lock values will be turned to 0 when as many digit were entered as there are password parts. In the example of the "1 - 2 - 3" code where someone accidentally enters the wrong password "1 - 2 - 4" and tries to correct it by later adding a 3, the lock receives the password input "3 - 0 - 0". It loops around too, but resets all further number inputs to 0.
 
-Oops, some of these images are swapped.
 <table>
   <tr>
     <img src="https://github.com/xviable/escape-sim-room-editor-docs/blob/main/images/inplace-lock.gif?raw=true" height="125">
