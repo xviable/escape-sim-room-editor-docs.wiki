@@ -23,6 +23,8 @@ It is not possible to make two directly adjacent rooms with this mode. But you w
 [Controls Reference](https://github.com/xviable/escape-sim-room-editor-docs/wiki/Controls)
 
 ## Other Tips and Tricks
+[Fixing Item Orientation](https://github.com/xviable/escape-sim-room-editor-docs/wiki/Fixing-Item-Orientation): You can change the way items face in your inventory using Parent/Child relationships with transparent objects like Transparents and Space Stickers
+
 Forcing lost items back into the host inventory - By Franch
 
 Items that fall through the floor can be forced to "respawn" in the player inventory. If they are tagged as keys or notes they will respawn at 0,2,0, the natural spawn point. But if the spawn is no longer accessible, glitched key items also are not accessible. By having a slot below 0,2,0 catch them and reject them back into the player inventory this problem can be solved. Not all items can fall into a slot, but they can have a parent item that does and then is made tiny and hidden in the important object.
