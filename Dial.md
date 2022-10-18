@@ -13,8 +13,9 @@ This determines the axis around which the turnable spins. There is no player axi
 VALUE COUNT
 The number of section the dial is split into. Do not enter a 0 here, else the game will try to divide by 0, which leads to errors that will clutter your playerlog.
 
-VALUE OUTPUT RANGE
-If you have a dial with the VALUE COUNT 4, it has 4 sections to which you can turn your wheels. The OUTPUT those sections give depends on the VALUE OUTPUT RANGE. This is going to be a bit weird, so do not be alarmed if you feel confused at first. Let's take our 4-section turnable wheel. The top section output (with me applying a forward spin axis) is 0. The following section outputs will be determined by what you enter as "Range". If you have 4 sections from your VALUE COUNT of 4 and then enter 8 as the OUTPUT RANGE, the output of the sectors will look like this:
+**Value Output Range**
+- Specifies which range of numbers are assigned to each section. It's almost always best to keep these the same (i.e. both would be 12 for a clock face)
+- If you have a dial with the VALUE COUNT 4, it has 4 sections to which you can turn your wheels. The OUTPUT those sections give depends on the **Value Output Range**. This is going to be a bit weird, so do not be alarmed if you feel confused at first. Let's take our 4-section turn-able wheel. The top section output (with me applying a forward spin axis) is 0. The following section outputs will be determined by what you enter as "Range". If you have 4 sections from your VALUE COUNT of 4 and then enter 8 as the OUTPUT RANGE, the output of the sectors will look like this:
 
 ![image](https://user-images.githubusercontent.com/2043673/194778150-4a5b6870-48e3-4283-b26a-42b4b1252d79.png)
 
