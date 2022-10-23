@@ -77,7 +77,7 @@ Locks accept input from Dials, Turnables, Buttons, Slots, Triggers and _other Lo
 
 
 - **On Lock**
-  
+ 
   If the password conditions are no longer met, things that are added here will get activated. It can activate animations, but apparently this can not be used to send a 1/0 value to another lock.
 
 ### Common uses for a lock
@@ -89,3 +89,8 @@ Locks accept input from Dials, Turnables, Buttons, Slots, Triggers and _other Lo
 ### Gotchas
 - Locks that get relocked will turn their status to "0" and send a "passive" 0 to connected locks. That means it will change the input on the connected lock but not cause the lock to check if the password conditions are met
 - Remember that Dials and Turnables are able to give input that ranges from 0 to whatever you set, while Button, Slots, Triggers and other Locks only can send one specific number (Output Value) and 0.
+
+### Additional Notes
+- The lock object has multiple "indexes" to pass values to from zero up to the number of values your password contains
+- Locks also have a reset field, "R", that can be accessed from Scripts by targeting index -400
+- Locks also have a master unlock field, "U", that can be accessed from Scripts by targeting index -500
