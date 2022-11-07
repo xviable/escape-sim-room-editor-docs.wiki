@@ -44,3 +44,10 @@ Animated items cannot be assigned as keys. Assign them to be keys first, then an
 
 Some items can fall into slots if placed or dropped above them, others will fall through slots. To make items fall into slots that normally wouldn't you can give them a slotable parent and hide that inside the actual object. It will lend its slotableness to the child.
 
+
+---
+
+# Gotchas
+
+- When a slot rejects an incorrect key the slot will send a 0 value to whatever it is connected to
+
