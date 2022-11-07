@@ -89,6 +89,7 @@ Locks accept input from Dials, Turnables, Buttons, Slots, Triggers and _other Lo
 ### Gotchas
 - Locks that get relocked will turn their status to "0" and send a "passive" 0 to connected locks. That means it will change the input on the connected lock but not cause the lock to check if the password conditions are met
 - Remember that Dials and Turnables are able to give input that ranges from 0 to whatever you set, while Button, Slots, Triggers and other Locks only can send one specific number (Output Value) and 0.
+- Locks cannot have an output of 0
 
 ### Additional Notes
 - The lock object has multiple "indexes" to pass values to from zero up to the number of values your password contains
