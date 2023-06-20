@@ -11,7 +11,7 @@ It is not possible to make two directly adjacent rooms with this mode. But you w
 ## Basic Controls
 - Undo: Ctrl + Z
 - Redo: Ctrl + Shift + z
-- Copy + Paste: Ctrl + D or Ctrl + C
+- Copy + Paste: Ctrl + D or Ctrl + C. Either of these create a duplicate directly on top of the original, move it away to use it.
 - Moving: Press down Right Mouse to look around with the camera. For moving, use WASD while the right mouse button is pressed down. Left shift lets you "run".
 - Starting a test run at the camera location instead of the spawn: Ctrl + Click the test run button
 - Focus on an item: F
