@@ -120,8 +120,18 @@ There are many different tools under the "Logic" section that enable you to do s
           <b>Script</b>
         </a>
       </td>
-      <td align="center" valign="middle" width="150" height="120"></td>
-      <td align="center" valign="middle" width="150" height="120"></td>
+      <td align="center" valign="middle" width="150" height="120">
+        <a href="https://github.com/xviable/escape-sim-room-editor-docs/wiki/Mirror">
+          <img src=""><br/>
+          <b>Mirror</b>
+        </a>
+      </td>
+      <td align="center" valign="middle" width="150" height="120">
+        <a href="https://github.com/xviable/escape-sim-room-editor-docs/wiki/Puzzle">
+          <img src=""><br/>
+          <b>Puzzle</b>
+        </a>
+      </td>
     </tr>
   </tbody>
 </table>
