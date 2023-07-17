@@ -12,4 +12,4 @@
 
 [Scripting (LUA)](https://github.com/xviable/escape-sim-room-editor-docs/wiki/Scripting)
 
-[Hints for Noobs](
+[Hints for Noobs](https://github.com/xviable/escape-sim-room-editor-docs/wiki/Hints-for-noobs)
