@@ -11,3 +11,5 @@
 [Object Behaviours](https://github.com/xviable/escape-sim-room-editor-docs/wiki/Object-Behaviours#object-behaviours)
 
 [Scripting (LUA)](https://github.com/xviable/escape-sim-room-editor-docs/wiki/Scripting)
+
+[Hints for Noobs](
