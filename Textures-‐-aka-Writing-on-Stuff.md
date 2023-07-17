@@ -1,6 +1,7 @@
-With grateful thanks to Ich/Obvious for this insight...
+With grateful thanks to Ich/Obvious for these insights...any issues with the transcribing are mine and mine alone...also I haven't figured out how to do pictures yet so bear with me...
 
 **Basics**
+
 Update: I finally found time to update this guide to cover all the current new features! Yay!
 
 Hello and welcome to my guide.
