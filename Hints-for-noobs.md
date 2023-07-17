@@ -1,4 +1,4 @@
-As a noob myself, I've learnt a load of things through experimentation and through the amazing help from the group on Discord (if you aren't already on it, JOIN NOW! It's the single best thing you can do.
+As a noob myself, I've learnt a load of things through experimentation and through the amazing help from the group on Discord (if you aren't already on it, JOIN NOW! It's the single best thing you can do).
 
 **Tiny Parents**
 
