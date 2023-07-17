@@ -21,4 +21,4 @@ It can be scaled to any size, and works in any direction (e.g. on the floor/ceil
 - Using a light source to illuminate a mirror can make the reflection and contrast clearer, but will also make it shinier, especially the surface structure. The lighting should be indirect and the light source out of the mirror's reflection range. Try placing a point light well above the mirror, pointing down.
 
 ![image](https://github.com/xviable/escape-sim-room-editor-docs/assets/135688731/eb6b1ab8-b763-4728-8732-7b89e6410e55)
-a **very** vintage mirror with a transparent overlay
+a **very** vintage mirror made with a transparent overlay
