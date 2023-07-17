@@ -1,1 +1,4 @@
 As a noob myself, I've learnt a load of things through experimentation and through the amazing help from the group on Discord (if you aren't already on it, JOIN NOW! It's the single best thing you can do.
+
+###Tiny Parents
+There's a lot of things that Tiny Parents will enable. Basically you create a wee little thing and bury it inside its child (make sure the child is now static) then you can use the Tiny Parent as (for example) a key to a slot...which means you can make a slot accept a number of different items as keys. The Gotcha is that you need to have the child in the right rotational position before parenting it - otherwise the key position changes within the slot and you'll have to redo it. So - create the object, position it where you want the player to find it, make and bury the Tiny Parent, then position the TP in the slot.
