@@ -1,5 +1,9 @@
 As a noob myself, I've learnt a load of things through experimentation and through the amazing help from the group on Discord (if you aren't already on it, JOIN NOW! It's the single best thing you can do).
 
+**Basic Design Stuff**
+
+Start with the end in mind. What is the final puzzle that will trigger the end of the room? What are the puzzles that will lead the player to that point? Design the room keeping in mind the logical movements of the player. Build the puzzles, creating hints and walkthroughs as you go. TEST every time you make a major change, and don't be afraid to ask for testing help in Discord.
+
 **Tiny Parents**
 
 There's a lot of things that Tiny Parents will enable. Basically you create a wee little thing and bury it inside its child (make sure the child is now static) then you can use the Tiny Parent as (for example) a key to a slot...which means you can make a slot accept a number of different items as keys. The Gotcha is that you need to have the child in the right rotational position before parenting it - otherwise the key position changes within the slot and you'll have to redo it. So - create the object, position it where you want the player to find it, make and bury the Tiny Parent, then position the TP in the slot.
