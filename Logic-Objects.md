@@ -122,10 +122,7 @@ There are many different tools under the "Logic" section that enable you to do s
       </td>
       <td align="center" valign="middle" width="150" height="120">
         <a href="https://github.com/xviable/escape-sim-room-editor-docs/wiki/Mirror">
-          <img src="https://github.com/xviable/escape-sim-room-editor-docs/assets/135688731/e658d211-c8d3-4b7a-9b90-c025779a66e9"><br/>
           <img src="https://github.com/xviable/escape-sim-room-editor-docs/assets/135688731/91065937-39f9-4fca-bf98-79a383ad7028"><br/>
-
-
           <b>Mirror</b>
         </a>
       </td>
