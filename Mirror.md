@@ -7,7 +7,7 @@
 A mirror can be placed like a one-sided plane and will reflect everything visible in the room, just as you would expect a normal mirror to do.
 It can be scaled to any size, and works in any direction (e.g. on the floor/ceiling), but there are some limitations.
 
-## Limitations:
+## Limitations
 - performance will degrade quickly if you have too many mirror or if your mirrors are too large in scale. Try to stick with one regular-scale mirror per room and disable any mirrors outside the player's field of vision.
 - a mirror does not reflect the reflection of other mirrors
 - a mirror does not reflect items of clothing worn by the player
