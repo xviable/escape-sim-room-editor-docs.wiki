@@ -197,6 +197,8 @@ Planes
 
 Planes are a quick and easy way to add your images into the game. They are not able to display transparency and they just have one side. Many people use them as notes and paper sheets for convenience reasons. There are some fundamental problems with that: They are very thin and can easily get lost. They are invisible from one side, which looks bad in the inventory and can be confusing in zoom or when the object dropped on the wrong side. Instead the envelope item is often used as a paper replacement with great success, because it has thickness and more organic edges. Alternatively two planes can be parented back to back to each other. Or the Transparent Double Sided can be used without transparent texture to create a double sided "sheet". Those options sadly do not offer thickness either though.
 
+(Note from k8sparrot) - I use these a lot. I create a png from whatever app you have, then texture it onto a plane. Then duplicate and change the angle so it appears on the reverse side of the original (which now needs to be the parent). It is fiddly but works...eventually. When I figure out the exact "how to" I'll let you know!
+
 Transparents
 
 Many edits are easiest done by not messing with the original textures, but by using the Transparent Logic Objects to create decals. Those items allow for gradual transparency.
