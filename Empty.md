@@ -18,3 +18,7 @@ An item that can be used to link items together via parent/children relationship
     - Move child objects
     - Send numeric output and trigger other logic items
     - Stack animations since objects can only store one animation
+
+#### Want to color your empty?
+Thanks Robin for this tip - Add a parent, like a cube. Paint the cube, and the empty will be painted as well.
+Then you can unparent and delete the cube.
