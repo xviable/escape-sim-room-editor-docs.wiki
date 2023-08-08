@@ -201,7 +201,7 @@ Planes are a quick and easy way to add your images into the game. They are not a
 
 Transparents
 
-Many edits are easiest done by not messing with the original textures, but by using the Transparent Logic Objects to create decals. Those items allow for gradual transparency.
+Many edits are easiest done by not messing with the original textures, but by using the Transparent Logic Objects to create decals. Those items allow for gradual transparency. (note from K8sparrot - you can add a transparent texture to some items - just create a transparent png and save it in your room folder).
 
 See the upper left gradient for the transparency/opacity ability.
 
