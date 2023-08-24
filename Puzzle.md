@@ -9,28 +9,29 @@ The puzzle logic object allows you to mark players' progress, manage available w
 ## How to set up puzzles
 
 For every puzzle in your room, do the following:
-- place one puzzle object
+- place one puzzle object and give it a meaningful name
 - connect all previous puzzles that are required to solve this puzzle as puzzle conditions
-- optional: create a walkthrough section (optional), then connect it under hints
+- optional: create a walkthrough section, then connect it under hints
 - optional: create in-game hints and catch-up effects for versus mode (e.g. to show outlines of objects where they must be placed, or to remove obstacles), then connect these as competitor targets
+- when the player solves the puzzle, send a signal to the puzzle object
 
 ## Effects of puzzles
 
 ### In Single player mode
-- on solving all puzzles listed as conditions, connected walkthrough section is made available
-- on solving the puzzle, a sound will play
-- on solving the puzzle, all its walkthrough sections will be hidden (unless other active puzzles also list them)
+- a sound will play
+- all its walkthrough sections will be hidden (unless other active puzzles also list them)
 - the competitor targets will be triggered (bug)
+- on solving all puzzles listed as conditions, connected walkthrough sections are made available
 
 ### In co-op mode
 - same as single-player mode
 - a message will be shown to all players "<PLAYER NAME> has solved <PUZZLE NAME>"
 
 ### In versus mode
-- on solving the puzzle, a sound will play
+- a sound will play
 - a message will be shown to all players: "<PLAYER NAME> has solved <PUZZLE NAME>"
-- on solving the puzzle, all its walkthrough sections will become visible for competitors that have not solved the puzzle yet, and have fulfilled their conditions
-- on solving the puzzle, all its competitor targets will be triggered for all players (competitors and for active player)
+- all its walkthrough sections will become visible **for competitors** that have not solved the puzzle yet, and have fulfilled their conditions
+- all its competitor targets will be triggered **for all players** (competitors and for active player)
 
 
 ## Settings
