@@ -37,9 +37,13 @@ For every puzzle in your room, do the following:
 ## Settings
 
 **PUZZLE NAME** The name displayed when a puzzle is solved. Leave empty to show no message.
+
 **MUTE SOUND** When checked, no sound will be played when a puzzle is solved
+
 **HINTS** Connects any number of walkthrough sections (use + to add more) - see effects of puzzles above for behaviour in different play modes
+
 **PUZZLE CONDITIONS** Connect to all puzzles that must be solved for this puzzles to be available or solvable
+
 **COMPETITOR TARGETS** A signal (1) is sent to these targets by the puzzle when it's solved. In co-op, they are triggered for opponents. In single player, they are triggered for the triggering player
 
 ## Helpful Hints
