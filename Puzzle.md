@@ -44,3 +44,6 @@ For every puzzle in your room, do the following:
 ## Helpful Hints
 
 To avoid triggering competitor targets for the active player (who has already solved the puzzle), route the signal from the puzzle through a lock (password 0,1). Connect the puzzle to pin 2, and connect the event that triggers the puzzle to pin 1.
+
+A puzzle with no condition will reveal its hints at the beginning of the room. If you want to reveal them after other events (for example, when entering a room), use an additional puzzle as condition. Mute that puzzle's sound and leave its name empty, and trigger it when the real puzzle is reached.
+Note that this dummy puzzle will still appear in the puzzle count for versus mode.
