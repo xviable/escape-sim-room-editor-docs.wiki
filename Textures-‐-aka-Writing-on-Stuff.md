@@ -259,7 +259,7 @@ There are several palettes of colours that make things easier for three types of
 
 This here shows how those colours look to the different colourblindnesses:
 
-<img src="https://github.com/xviable/escape-sim-room-editor-docs/blob/main/images/Accessability%20image%202.png" width="700" >
+<img src="https://github.com/xviable/escape-sim-room-editor-docs/blob/main/images/Accessability%20image%202.jpg" width="700" >
 
 Still it there can be issues when colours are badly combined. Avoid the following colour combinations if possible:
 - Green & Red
