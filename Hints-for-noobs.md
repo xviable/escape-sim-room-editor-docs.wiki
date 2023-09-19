@@ -6,9 +6,7 @@ Start with the end in mind. What is the final puzzle that will trigger the end o
 
 **Learn from others**
 
-This is all open-source stuff. You can copy a room that has something you want to learn from but DON'T be a dick and copy things without first getting permission from the original author. You can ask permission in either Discord or Steam - I've found that authors are happy to let me use stuff, I think it's polite to credit them in your room Description.
-
-Also - do NOT publish a copy of someone else's room. If you do it by accident - delete it. Immediately!
+This is all open-source stuff. You can copy a room that has something you want to learn from but DON'T be a dick and copy things without first getting permission from the original author. You can ask permission in either Discord or Steam - I've found that authors are happy to let me use stuff, I think it's polite to credit them in your room Description. Also - do NOT publish a copy of someone else's room. If you do it by accident - delete it. Immediately!
 
 **Tiny Parents**
 
