@@ -116,7 +116,7 @@ There are many different tools under the "Logic" section that enable you to do s
       </td>
       <td align="center" valign="middle" width="150" height="120">
         <a href="https://github.com/xviable/escape-sim-room-editor-docs/wiki/Roulette">
-          <img src="https://github.com/xviable/escape-sim-room-editor-docs/assets/2043673/cb5d6191-0f69-4537-8eac-1cc2f6f299f8"><br/>
+          <img src="https://github.com/xviable/escape-sim-room-editor-docs/assets/2043673/fba06dfd-334f-4a80-9db8-d3a4b81e213d"><br/>
           <b>Roulette</b>
         </a>
       </td>
