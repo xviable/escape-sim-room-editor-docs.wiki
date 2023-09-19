@@ -1,6 +1,6 @@
-With grateful thanks to Ich/Obvious for these insights...any issues with the transcribing are mine and mine alone...also I haven't figured out how to do pictures yet so bear with me...
+With grateful thanks to Ich/Obvious for these insights...any issues with the transcribing are mine and mine alone...
 
-**Basics**
+## **Basics**
 
 Update: I finally found time to update this guide to cover all the current new features! Yay!
 
@@ -36,7 +36,9 @@ Before we start, a few important infos to handle some common bugs and problems:
 
 - Items that can handle transparency textures are the space stickers and Alchemy pack carpets, as well as some other props. Their transparency does not work gradually though, but either something is fully transparent or not. The threshold for this is alpha >= 88. Thanks to Sethbling for testing and sharing the value. For gradual transparency you can use the Transparent logic item.
 
-**Overlay Method**
+## **Replacing Textures**
+
+### **Overlay Method**
 
 If you want to paint a small hint on a piece of paper, have a number carved into your table or just change the overall colour of an item, the Overlay Method might be the quickest and best solution.
 
@@ -80,7 +82,7 @@ Reenter the Editor. Done!
 
 <img src="https://github.com/xviable/escape-sim-room-editor-docs/blob/main/images/Overlay%20image%205.jpg" width="700" >
 
-**Replacement Method**
+### **Replacement Method**
 
 This method is used for higher resolution or for objects with complex structure. Also it is easier on the file size.
 
@@ -131,18 +133,18 @@ If you still want to edit the image a bit or adjust the texture, you do not need
 
 Most assets will not display transparent textures.
 
-**Planes and Transparents**
+## **Planes and Transparents**
 
 Other than most other objects, Planes and transparents will accept you image file without needing you to tweak the position of the visible part within the image file. They will show the images exactly as you upload them. So downloading their textures for editing is not needed. Keep in mind that in many cases you still will want to scale your original images to a square and adjust the Plane or Transparent in the editor to then properly display the image
 
-Planes
+### Planes
 
 
 Planes are a quick and easy way to add your images into the game. They are not able to display transparency and they just have one side. Many people use them as notes and paper sheets for convenience reasons. There are some fundamental problems with that: They are very thin and can easily get lost. They are invisible from one side, which looks bad in the inventory and can be confusing in zoom or when the object dropped on the wrong side. Instead the envelope item is often used as a paper replacement with great success, because it has thickness and more organic edges. Alternatively two planes can be parented back to back to each other. Or the Transparent Double Sided can be used without transparent texture to create a double sided "sheet". Those options sadly do not offer thickness either though.
 
 (Note from k8sparrot) - I use these a lot. I create a png from whatever app you have, then texture it onto a plane. Then duplicate and change the angle so it appears on the reverse side of the original (which now needs to be the parent). It is fiddly but works...eventually. When I figure out the exact "how to" I'll let you know!
 
-Transparents
+### Transparents
 
 Many edits are easiest done by not messing with the original textures, but by using the Transparent Logic Objects to create decals. Those items allow for gradual transparency. (note from K8sparrot - you can add a transparent texture to some items - just create a transparent png and save it in your room folder).
 
@@ -156,7 +158,7 @@ Below it you see two types of Transparents. The one on the left has no backside 
 
 
 
-**Custom Workshop Thumbnails**
+## **Custom Workshop Thumbnails**
 
 As you have noticed, many people use custom thumbnails in the Workshop with added text or graphical effects. This can be done very easily:
 
@@ -174,7 +176,7 @@ Another method is to add a plane with your custom thumbnail image on it into a h
 
 The Transparents can be used to create floating text that can be animated out of the room again before the players fully loaded in. This way the thumbnail camera view can be used to have a screenshot of the room with floating title text, again without having to have the preview.jpg updated all the time!
 
-**Tips, Tricks and Troubleshooting**
+## **Tips, Tricks and Troubleshooting**
 
 If your textures looks blurry in game, your resolution is too low. Just increase the canvas size in a paint program beyond the original size to create higher resolution textures.
 
@@ -191,7 +193,7 @@ Replacing the textures of the walls/floor/ceiling placed in the expansion mode i
 
 Texture issues with importet custom 3D models may arise. E.g. their texture often are way too large and bloat up the room's file size. In such cases you will need to install a 3D modeling Software (e.g. Blender is free one) and modify their texture there and replace their previous file in your room folder.
 
-**Accessability**
+## **Accessability**
 
 A surprising number of people is colourblind, that means they can not see one or more colours properly. Statistically 1 in 12 males is affected by some degree of colourblindness (women can also be affected, but way more rarely). So you too might know way more colourblind people than you think!
 
@@ -216,7 +218,7 @@ Still it there can be issues when colours are badly combined. Avoid the followin
 My rooms have additional colourblind-friendly traits (e.g. item size differences, shape differences or pattern differences, not saying "look for a blue button" but showing the actual colour as reference) and my Hint System gives special hints or skip options for colourblind people if a riddle does not allow for any other workaround.
 This sounds like a lot of additional work, but it really is not. Once you get used to the idea, you automatically make those considerations in the same way as you already do "is this font big enough for people to read?" or "is this playable for most non-native speakers?".
 
-**Programs**
+## **Programs**
 
 Which program you should use depends on the task and on your skills.
 
@@ -227,7 +229,7 @@ If you posess and are able to handle Photoshop, go for that. If you either can h
 
 But if you - like me - just want to get the job done with good results but without a complex program, go and try PaintDotNet. It is a free downloadable program that has been around for ages. It is like a cross between Photoshop and Paint. Simple and intuitive to use, while it offers some of the basic Photoshop features. Additionally there are many, many plug-ins that allow you to tailor the program to your needs. [https://www.getpaint.net/](steam://openurl_external/https://steamcommunity.com/linkfilter/?url=https://www.getpaint.net/)
 
-**Free Texture Resources**
+## **Free Texture Resources**
 
 To stay on the legal and fair side of things only use textures that are free to use or are under creative commons copy right.
 
