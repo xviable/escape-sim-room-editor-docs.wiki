@@ -12,7 +12,28 @@ This is all open-source stuff. You can copy a room that has something you want t
 
 There's a lot of things that Tiny Parents will enable. Basically you create a wee little thing and bury it inside its child (make sure the child is now static) then you can use the Tiny Parent as (for example) a key to a slot...which means you can make a slot accept a number of different items as keys. Thanks Robin for this!
 
-The other
+The other great thing you can do with Tiny Parents is make items stack in inventory that don't usually stack. Here is a list of things that stack:
+
+* Basketball
+* Toy/Block (Letters)
+* Toy/Block (Shapes)
+* Toy/Train Toy
+* Toy/Wooden Cart Toy
+* Toy/Wooden Car Toy
+* Toy/Marker
+Toy/Marker Lid
+Toy/Pyramid Toy
+Egypt/Blue Stone Gem
+Egypt/Red Stone Gem
+Egypt/White Stone Gem
+Egypt/Gold Coin
+Office/(Gold or Black) Pen
+Office/Can
+Office/Mug (Omega Logo)
+Space/Gas Container
+Misc/Metal Piece (5th one only?)
+Misc/Glass Flask
+
 
 Gotchas:
 * You need to have the child in the right rotational position before parenting it - otherwise the key position changes within the slot and you'll have to redo it. So - create the object, position it where you want the player to find it, make and bury the Tiny Parent, then position the TP in the slot. 
