@@ -51,67 +51,24 @@ How to do it:
 - Click the item you want to overlay.
 - Click "Paint" and use the in-built paint function to draw a rough sketch of what you want. You will use this sketchs as a guide later on. So pay attention to correct placement most of all!
 
+<img src="https://github.com/xviable/escape-sim-room-editor-docs/blob/main/images/Overlay%20image%201.jpg" width="700" >
+
 - Save the doodle to create an overlay .png file in your room folder, then save&exit the editor. This is important because the improved overlay textures we are going to make will not show until you restart the editor. Also this way you prevent the game overwriting your improved overlay with the old doodle again.
 
 - Open your room folder and locate the .png file with the long and complex random letter name that shows your overlay. Open it in an editor that can handle TRANSPARENCY. (See respective section for advice on programs to use)
 
 - Sometimes there are multiple files, which can be confusing. This happens because items have more than one surface and you will write on ALL the surfaces at once, that are behind your paintbrush. With most items that is easily sorted, but I took the clipboard as an extreme example.
 
-
-
-
-
-
-
+<img src="https://github.com/xviable/escape-sim-room-editor-docs/blob/main/images/Overlay%20image%202.jpg" width="700" >
 
 In such a case just add a number or whatever on each, but always a different one for each. save them all and restart your room in the editor. That way you will see which is linked to the surface you are looking for.
 Here I did this with a yellow T and added blue numbers to each of the Ts in each of the 4 files that the game created of this overlay. Again: Most simple items will just give you one file.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+<img src="https://github.com/xviable/escape-sim-room-editor-docs/blob/main/images/Overlay%20image%203.jpg" width="700" >
 
 When booting things up again in the editor, the new textures will be there. In this example you will see why it is important to not use lines or dots for marking, but actual letters or numbers:
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+<img src="https://github.com/xviable/escape-sim-room-editor-docs/blob/main/images/Overlay%20image%204.jpg" width="700" >
 
 Some files additionally MIRROR the text on the surface you are trying to write on. You wil not notice that if you don't do a propper doodle or propper test numbers, you might end up creating a mirror checklist that requires additional work to fix. Or which you notice too late.
 
@@ -121,6 +78,7 @@ In our case we need to mirror and turn our new text in the graphics program. Wor
 Put all your new text on there, save the file under its original name and as a .png file.
 Reenter the Editor. Done!
 
+<img src="https://github.com/xviable/escape-sim-room-editor-docs/blob/main/images/Overlay%20image%205.jpg" width="700" >
 
 **Replacement Method**
 
@@ -128,50 +86,35 @@ This method is used for higher resolution or for objects with complex structure.
 
 As an example we will change the texture of a painting to show something different.
 
+<img src="https://github.com/xviable/escape-sim-room-editor-docs/blob/main/images/Replacement%20image%201.jpg" width="700" >
+
 Start by downloading the in-game textures.
 You can do that by clicking on the prop and expand the "Textures" tab. Now you can click on the individual texture you want to replace and download it into your room folder. If you have not saved the room before, it will ask you to create a save in order to have a room folder.
 
+<img src="https://github.com/xviable/escape-sim-room-editor-docs/blob/main/images/Replacement%20image%202.jpg" width="700" >
 
+_Even if you want to fully replace a texture, downloading the original texture is important. Because with a few exceptions the textures are specifically arranged and you will need to create the new one in a similar way. Else parts of it will be cut off._
 
-
-
-Even if you want to fully replace a texture, dowloading the original texture is important. Because with a few exceptions the textures are specifically arranged and you will need to create the new one in a similar way. Else parts of it will be cut off.
-
-
+<img src="https://github.com/xviable/escape-sim-room-editor-docs/blob/main/images/Replacement%20image%203.jpg" width="700" >
 
 Some textures may look different then expected, because the original object consists of several layers of texture. The editor will just offer you one.
 
-
-
-
-
-
+<img src="https://github.com/xviable/escape-sim-room-editor-docs/blob/main/images/Replacement%20image%204.jpg" width="700" >
 
 Open a new file in a graphics program. (See the paragraph later in the guide for recommendations)
 This gives you the information as to where you will need to put your new image. See the black line on the side? (sorry for the blurry image) That part will not be displayed on the canvas! Every object uses different parts of a texture file. So you will need to check every texture preview and can't just reuse the same for all paintings. In many cases a bit trial and error will be involved.
 Now we add the image we want to replace the man with.
 
-
-
-
+<img src="https://github.com/xviable/escape-sim-room-editor-docs/blob/main/images/Replacement%20image%205.jpg" width="700" >
 
 The new image has a different side ratio than the man. But that is not a problem. In the Editor we will later pull the painting prop wider, to have the correct side ratio there. Here we just stretch the image to fit into the assigned space. Save the file as a .png or .jpg in your room folder.
 
-
-
-
-
-
-
-
-
+<img src="https://github.com/xviable/escape-sim-room-editor-docs/blob/main/images/Replacement%20image%206.jpg" width="700" >
 
 In the Editor you then select the texture you want to replace and choose your new texture from the folder.
 The change will take place immediately.
 
-
-
-
+<img src="https://github.com/xviable/escape-sim-room-editor-docs/blob/main/images/Replacement%20image%207.jpg" width="700" >
 
 Now adjust the item to fit you texture.
 
