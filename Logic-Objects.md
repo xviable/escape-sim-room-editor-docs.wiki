@@ -128,7 +128,7 @@ There are many different tools under the "Logic" section that enable you to do s
       </td>
       <td align="center" valign="middle" width="150" height="120">
         <a href="https://github.com/xviable/escape-sim-room-editor-docs/wiki/Puzzle">
-          <img src=""><br/>
+          <img src="https://github.com/xviable/escape-sim-room-editor-docs/assets/2043673/4163e939-179c-4e3c-ae9b-1feb60cf10c8"><br/>
           <b>Puzzle</b>
         </a>
       </td>
