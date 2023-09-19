@@ -16,13 +16,7 @@ Thus, when yellow is triggered, the yellow trigger will move into the "magic" ch
 
 ### FIGURE 3: EXAMPLE PASSCODE
 Here you can see the result after the roulette wheels randomly selected (from bottom to top) the passcode Yellow, Green, Red, Blue, Blue, Red. These triggers have been moved into the "magic" channel. Also note because the empty waypoints range from 0.25 to 1.0 (yellow to blue), the end result is that the targeted empties all end up in the same vertical channel at the far right, which is why their colored triggers line up in the "magic" channel.
-. 
-Image
-Image
-Image
-Franch🥑
-OP
- — 08/25/2023 11:04 PM
+
 ## Part 2/3:
 
 ### FIGURE 4: SOLUTION CHANNEL AND RESET CHANNEL
@@ -40,11 +34,7 @@ If the empty hits the trigger that matches its own color (and only detects that 
 If the empty hits a different color, nothing happens which will mean the Continuous lock never gets the complete passcode, resulting in a fail.
 
 I have separate sets of pressure plate triggers corresponding to each pin, that I animate into position sequentially. These drive the tiny colored empty animations. But, there would be any number of ways to do this. 
-Image
-Image
-Franch🥑
-OP
- — 08/25/2023 11:13 PM
+
 ## Part 3/3:
 
 ### FIGURE 6: RESETTING THE PASSCODE
@@ -60,9 +50,7 @@ Note this lock is not usable by the player or for solution logic - it does not k
 The larger "Player Input" display is where the magic happens. This is a continuous lock, linked to every trigger in the solution channel.
 
 When a tiny colored "player input" empty bounces in/out of its corresponding colored trigger, that sends a 1-0 to this lock.
-. 
-Image
-Image
+
 So, if all six inputs are correctly entered on my colored pressure plates, that will send 1-0-1-0-1-0-1-0-1-0-1-0 to the lock; any incorrect pressure plate presses will send nothing.
 
 After the sixth input (regardless if it is correct or incorrect), I send a 2 to the continuous lock which serves to end the pattern (and also to reset the pattern, since I don't want the lock to count any prior 1-0 inputs towards the next combination after the reset). When the continuous lock sees this exact string of 13 numbers, it unlocks and tells the player they entered a correct solution.
