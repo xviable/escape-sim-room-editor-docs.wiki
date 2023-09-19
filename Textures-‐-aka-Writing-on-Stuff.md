@@ -255,11 +255,11 @@ A surprising number of people is colourblind, that means they can not see one or
 It turns into a problem when we make puzzles that require a colourcode for entering or finding a solution. Sadly way too many games do not take that into account, despite workarounds being simple and quick.
 There are several palettes of colours that make things easier for three types of colourblindness and allow people to distinguish the different colours better. Here an example of "good" colours:
 
-
+<img src="https://github.com/xviable/escape-sim-room-editor-docs/blob/main/images/Accessability%20image%201.png" width="700" >
 
 This here shows how those colours look to the different colourblindnesses:
 
-
+<img src="https://github.com/xviable/escape-sim-room-editor-docs/blob/main/images/Accessability%20image%202.png" width="700" >
 
 Still it there can be issues when colours are badly combined. Avoid the following colour combinations if possible:
 - Green & Red
