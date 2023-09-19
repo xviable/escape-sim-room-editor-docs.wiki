@@ -2,9 +2,9 @@ Franch, winner of the September 2023 Build-a-Room competition, made extensive us
 
 A few days ago I mentioned putting together a tutorial on how I'm using the new roulette random logic items to set a dynamic passcode, show the passcode to player, check to see if their input is correct, and then resetting it (this is essentially how "Simon Says!" works in Get Down, Get Down!). This example is very specific to my puzzle, but the principle would work the same for any number of inputs or digits in the passcode. You could also strip out showing the pattern to the player etc. This is also a good way to track and reset any items dynamically (i.e. the player touches 3 of 8 things, but you need to know which 3 and only reset those).
 .
-# Part 1/3:
+## Part 1/3:
 
-## FIGURE 1: THE BASIC SETUP (note this is a top-down view, but orientation doesn't matter)
+### FIGURE 1: THE BASIC SETUP (note this is a top-down view, but orientation doesn't matter)
 Each horizontal row of triggers + empties is a parent chain that moves to the right, so the yellow empty is the master parent, followed by the red empty, etc. All the way to the leftmost blue trigger box. There is one horizontal row for each digit in the passcode.
 
 The central vertical channel ("Where the magic happens") is what will determine the correct passcode, much like an actual lock. The trick here is we are going to use roulette logic to determine which colored triggers get pulled into that "magic" channel, via the colored empty animation chain.
