@@ -21,20 +21,20 @@ The other great thing you can do with Tiny Parents is make items stack in invent
 * Toy/Wooden Cart Toy
 * Toy/Wooden Car Toy
 * Toy/Marker
-Toy/Marker Lid
-Toy/Pyramid Toy
-Egypt/Blue Stone Gem
-Egypt/Red Stone Gem
-Egypt/White Stone Gem
-Egypt/Gold Coin
-Office/(Gold or Black) Pen
-Office/Can
-Office/Mug (Omega Logo)
-Space/Gas Container
-Misc/Metal Piece (5th one only?)
-Misc/Glass Flask
-
+* Toy/Marker Lid
+* Toy/Pyramid Toy
+* Egypt/Blue Stone Gem
+* Egypt/Red Stone Gem
+* Egypt/White Stone Gem
+* Egypt/Gold Coin
+* Office/(Gold or Black) Pen
+* Office/Can
+* Office/Mug (Omega Logo)
+* Space/Gas Container
+* Misc/Metal Piece (5th one only?)
+* Misc/Glass Flask
 
 Gotchas:
 * You need to have the child in the right rotational position before parenting it - otherwise the key position changes within the slot and you'll have to redo it. So - create the object, position it where you want the player to find it, make and bury the Tiny Parent, then position the TP in the slot. 
 * Once the TP is buried in its child you need to ensure that anytime you want to move the child you must make sure it is the TP you are moving, not the child. That one gets me on a regular basis.
+* Some stackables will stack with non-like items (eg items with a basketball TP will stack with items that have a gas canister TP). This causes a lot of confusion for players as they can no longer see both sets of items. I don't have a definitive list of which ones don't work as expected, so make sure you test thoroughly...and do it before you assign the TPs to hundreds of items then find you have to re-do it (voice of experience here).
