@@ -93,41 +93,30 @@ As an example we will change the texture of a painting to show something differe
 Start by downloading the in-game textures.
 You can do that by clicking on the prop and expand the "Textures" tab. Now you can click on the individual texture you want to replace and download it into your room folder. If you have not saved the room before, it will ask you to create a save in order to have a room folder.
 
-<img src="https://github.com/xviable/escape-sim-room-editor-docs/blob/main/images/Replacement%20image%202.jpg" width="700" >
-
 _Even if you want to fully replace a texture, downloading the original texture is important. Because with a few exceptions the textures are specifically arranged and you will need to create the new one in a similar way. Else parts of it will be cut off._
 
-<img src="https://github.com/xviable/escape-sim-room-editor-docs/blob/main/images/Replacement%20image%203.jpg" width="700" >
+<img src="https://github.com/xviable/escape-sim-room-editor-docs/blob/main/images/Replacement%20image%202.jpg" width="700" >
 
 Some textures may look different then expected, because the original object consists of several layers of texture. The editor will just offer you one.
 
-<img src="https://github.com/xviable/escape-sim-room-editor-docs/blob/main/images/Replacement%20image%204.jpg" width="700" >
+<img src="https://github.com/xviable/escape-sim-room-editor-docs/blob/main/images/Replacement%20image%203.jpg" width="700" >
 
 Open a new file in a graphics program. (See the paragraph later in the guide for recommendations)
 This gives you the information as to where you will need to put your new image. See the black line on the side? (sorry for the blurry image) That part will not be displayed on the canvas! Every object uses different parts of a texture file. So you will need to check every texture preview and can't just reuse the same for all paintings. In many cases a bit trial and error will be involved.
 Now we add the image we want to replace the man with.
 
-<img src="https://github.com/xviable/escape-sim-room-editor-docs/blob/main/images/Replacement%20image%205.jpg" width="700" >
+<img src="https://github.com/xviable/escape-sim-room-editor-docs/blob/main/images/Replacement%20image%204.jpg" width="700" >
 
 The new image has a different side ratio than the man. But that is not a problem. In the Editor we will later pull the painting prop wider, to have the correct side ratio there. Here we just stretch the image to fit into the assigned space. Save the file as a .png or .jpg in your room folder.
 
-<img src="https://github.com/xviable/escape-sim-room-editor-docs/blob/main/images/Replacement%20image%206.jpg" width="700" >
+<img src="https://github.com/xviable/escape-sim-room-editor-docs/blob/main/images/Replacement%20image%205.jpg" width="700" >
 
 In the Editor you then select the texture you want to replace and choose your new texture from the folder.
 The change will take place immediately.
 
-<img src="https://github.com/xviable/escape-sim-room-editor-docs/blob/main/images/Replacement%20image%207.jpg" width="700" >
+<img src="https://github.com/xviable/escape-sim-room-editor-docs/blob/main/images/Replacement%20image%206.jpg" width="700" >
 
 Now adjust the item to fit you texture.
-
-
-
-
-
-
-
-
-
 
 If you still want to edit the image a bit or adjust the texture, you do not need to close the editor or create a new image file. Just overwrite the file with the tweaked version. Then remove the texture replacement from the painting and re-select the new version of your texture. This way you can not only see the change instantly, but also prevent the editor from overwriting your improved file with the old again if you save your room.
 
@@ -139,6 +128,7 @@ Other than most other objects, Planes and transparents will accept you image fil
 
 ### Planes
 
+<img src="https://github.com/xviable/escape-sim-room-editor-docs/blob/main/images/Planes%20image%201.jpg" width="700" >
 
 Planes are a quick and easy way to add your images into the game. They are not able to display transparency and they just have one side. Many people use them as notes and paper sheets for convenience reasons. There are some fundamental problems with that: They are very thin and can easily get lost. They are invisible from one side, which looks bad in the inventory and can be confusing in zoom or when the object dropped on the wrong side. Instead the envelope item is often used as a paper replacement with great success, because it has thickness and more organic edges. Alternatively two planes can be parented back to back to each other. Or the Transparent Double Sided can be used without transparent texture to create a double sided "sheet". Those options sadly do not offer thickness either though.
 
@@ -148,15 +138,11 @@ Planes are a quick and easy way to add your images into the game. They are not a
 
 Many edits are easiest done by not messing with the original textures, but by using the Transparent Logic Objects to create decals. Those items allow for gradual transparency. (note from K8sparrot - you can add a transparent texture to some items - just create a transparent png and save it in your room folder).
 
+<img src="https://github.com/xviable/escape-sim-room-editor-docs/blob/main/images/Planes%20image%202.jpg" width="700" >
+
 See the upper left gradient for the transparency/opacity ability.
 
 Below it you see two types of Transparents. The one on the left has no backside and will be invisible if looked at from the back. The glorious Transparent Double Sided will allow your transparent to be viewed from both sides, like a paperdoll.
-
-
-
-
-
-
 
 ## **Custom Workshop Thumbnails**
 
@@ -186,6 +172,9 @@ The paint tool is often too bright. Choose a colour shade that is so dark that i
 
 Many objects have a shiny surface, which can cause issues under some circumstances. So the plane can not just get a texture of a concrete wall and look like one, because it will be very smooth and shiny.
 Franch found a way to change the glossiness of some objects by changing the opacity of a replacement texture.
+
+<img src="https://github.com/xviable/escape-sim-room-editor-docs/blob/main/images/Opacity%20image.jpg" width="700" >
+
  [Image by Franch]
 By making a unicolour red .png and gradually changing the opacity of it from 255 to 0 (0 here on the picture being totally matte and originally black, but painted red via overlay paint), the glossiness of the sphere can be gradually lowered. This does not work for all assets!
 
