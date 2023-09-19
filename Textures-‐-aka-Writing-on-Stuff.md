@@ -173,7 +173,7 @@ The paint tool is often too bright. Choose a colour shade that is so dark that i
 Many objects have a shiny surface, which can cause issues under some circumstances. So the plane can not just get a texture of a concrete wall and look like one, because it will be very smooth and shiny.
 Franch found a way to change the glossiness of some objects by changing the opacity of a replacement texture.
 
-<img src="https://github.com/xviable/escape-sim-room-editor-docs/blob/main/images/Opacity%20image.jpg" width="700" >
+<img src="https://github.com/xviable/escape-sim-room-editor-docs/blob/main/images/Opacity%20image.png" width="700" >
 
  [Image by Franch]
 By making a unicolour red .png and gradually changing the opacity of it from 255 to 0 (0 here on the picture being totally matte and originally black, but painted red via overlay paint), the glossiness of the sphere can be gradually lowered. This does not work for all assets!
