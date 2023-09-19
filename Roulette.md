@@ -5,6 +5,9 @@ A few days ago I mentioned putting together a tutorial on how I'm using the new 
 ## Part 1/3:
 
 ### FIGURE 1: THE BASIC SETUP (note this is a top-down view, but orientation doesn't matter)
+
+<img src="https://cdn.discordapp.com/attachments/1143062371972165762/1144616445746086038/Example_1.png" width="700">
+
 Each horizontal row of triggers + empties is a parent chain that moves to the right, so the yellow empty is the master parent, followed by the red empty, etc. All the way to the leftmost blue trigger box. There is one horizontal row for each digit in the passcode.
 
 The central vertical channel ("Where the magic happens") is what will determine the correct passcode, much like an actual lock. The trick here is we are going to use roulette logic to determine which colored triggers get pulled into that "magic" channel, via the colored empty animation chain.
